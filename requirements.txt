@@ -1,0 +1,10 @@
+streamlit
+openai
+python-dotenv
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn
+pytest

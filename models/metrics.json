@@ -1,0 +1,86 @@
+{
+  "rows": 3000,
+  "train_rows": 2400,
+  "test_rows": 600,
+  "class_counts": {
+    "Medium": 1314,
+    "High": 861,
+    "Low": 825
+  },
+  "best_params": {
+    "rf__max_depth": 8,
+    "rf__min_samples_leaf": 5,
+    "rf__n_estimators": 100
+  },
+  "comparison": [
+    {
+      "model": "Baseline (most frequent)",
+      "accuracy": 0.4383,
+      "precision_macro": 0.1461,
+      "recall_macro": 0.3333,
+      "f1_macro": 0.2032
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.7867,
+      "precision_macro": 0.7985,
+      "recall_macro": 0.7857,
+      "f1_macro": 0.7914
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.755,
+      "precision_macro": 0.7596,
+      "recall_macro": 0.7649,
+      "f1_macro": 0.7621
+    }
+  ],
+  "rf_train_accuracy": 0.8479,
+  "rf_cv_accuracy_mean": 0.7496,
+  "rf_cv_accuracy_std": 0.0166,
+  "per_class": {
+    "High": {
+      "precision": 0.7528,
+      "recall": 0.7791,
+      "f1-score": 0.7657,
+      "support": 172.0
+    },
+    "Medium": {
+      "precision": 0.7283,
+      "recall": 0.7034,
+      "f1-score": 0.7157,
+      "support": 263.0
+    },
+    "Low": {
+      "precision": 0.7976,
+      "recall": 0.8121,
+      "f1-score": 0.8048,
+      "support": 165.0
+    }
+  },
+  "confusion_matrix_High_Medium_Low": [
+    [
+      134,
+      38,
+      0
+    ],
+    [
+      44,
+      185,
+      34
+    ],
+    [
+      0,
+      31,
+      134
+    ]
+  ],
+  "feature_importance": {
+    "importance": 0.0746,
+    "quiz_score": 0.1232,
+    "completion": 0.1345,
+    "difficulty": 0.2747,
+    "days_remaining": 0.3929
+  },
+  "sklearn_version": "1.9.1"
+}
